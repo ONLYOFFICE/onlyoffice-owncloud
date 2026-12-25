@@ -15,14 +15,14 @@ This app allows users to edit office documents from [ownCloud](https://owncloud.
 
 The app allows to:
 
-* ✍️ Create and edit [text documents](https://www.onlyoffice.com/word-processor?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud), [spreadsheets](https://www.onlyoffice.com/spreadsheet-editor?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud), and [presentations](https://www.onlyoffice.com/slides?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud).
+* ✍️ Create and edit [text documents](https://www.onlyoffice.com/word-processor?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud), [spreadsheets](https://www.onlyoffice.com/sheets?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud), and [presentations](https://www.onlyoffice.com/slides?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud).
 * 📝 Create and edit PDF forms.
 * ✂️ Edit [PDF](https://www.onlyoffice.com/pdf-editor?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud) files.
 * 📊 View [diagram](https://www.onlyoffice.com/diagram-viewer?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud) files.
 * 🔗 Share files with different permission types - viewing/editing, commenting, reviewing, filling forms. It's also possible to restrict downloading (in all editors) and modifying filters (in spreadshhets). Sharing via public link is also available.
 * 👥 Co-edit documents in [real time](https://www.onlyoffice.com/seamless-collaboration?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud): two co-editing modes (Fast and Strict), Track Changes, comments, and built-in chat. Co-editing is also available several federated ownCloud instances connected to one Document Server.
 * 🌐 Work with documents, spreadsheets, and presentations within ownCloud Web.
-* 🤖 Enable [AI assistants](https://www.onlyoffice.com/ai-assistants?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud) in the editors to work faster and more efficient (it's possible to connect any AI provider).
+* 🤖 Enable [AI Tools](https://www.onlyoffice.com/ai-assistants?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud) in the editors to work faster and more efficient (it's possible to connect any AI provider).
 
 <p align="center">
   <a href="https://www.onlyoffice.com/office-for-owncloud?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud">
@@ -37,7 +37,7 @@ The app allows to:
 * **WORD**: DOC, DOCM, DOCX, DOT, DOTM, DOTX, EPUB, FB2, FODT, HML, HTM, HTML, HWP, HWPX, MD, MHT, MHTML, ODT, OTT, PAGES, RTF, STW, SXW, TXT, WPS, WPT, XML
 * **CELL**: CSV, ET, ETT, FODS, NUMBERS, ODS, OTS, SXC, XLS, XLSM, XLSX, XLT, XLTM, XLTX
 * **SLIDE**: DPS, DPT, FODP, KEY, ODG, ODP, OTP, POT, POTM, POTX, PPS, PPSM, PPSX, PPT, PPTM, PPTX, SXI
-* **PDF**: DJVU, DOCXF, OFORM, OXPS, PDF, XPS
+* **PDF**: DJVU, OXPS, PDF, XPS
 * **DIAGRAM**: VSDM, VSDX, VSSM, VSSX, VSTM, VSTX
 
 **For editing:**
@@ -57,7 +57,7 @@ ONLYOFFICE Document Server and ownCloud can be installed either on different com
 
 You can install free Community version of ONLYOFFICE Docs or scalable Enterprise Edition.
 
-To install free Community version, use [Docker](https://github.com/onlyoffice/Docker-DocumentServer) (recommended) or follow [these instructions](https://helpcenter.onlyoffice.com/docs/installation/docs-community-install-ubuntu.aspx) for Debian, Ubuntu, or derivatives.
+To install free Community version, use [Docker](https://github.com/onlyoffice/Docker-DocumentServer) (recommended) or follow [these instructions](https://helpcenter.onlyoffice.com/docs/installation/community/linux/installing/install-ubuntu) for Debian, Ubuntu, or derivatives.
 
 To install Enterprise Edition, follow instructions [here](https://helpcenter.onlyoffice.com/docs/installation/enterprise).
 
@@ -67,7 +67,7 @@ To use ONLYOFFICE behind a proxy, please refer to [this article](https://helpcen
 
 You can also use our **[Docker installation](https://github.com/ONLYOFFICE/docker-onlyoffice-owncloud)** to install pre-configured Document Server (free version) and ownCloud with a couple of commands.
 
-Alternatively, you can opt for ONLYOFFICE Docs Cloud which doesn't require downloading and installation. To get ONLYOFFICE Docs Cloud, get started [here](https://www.onlyoffice.com/docs-registration?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud).
+Alternatively, you can opt for ONLYOFFICE Docs Connect which doesn't require downloading and installation. [Get started here](https://www.onlyoffice.com/signup?utm_source=github&utm_medium=cpc&utm_campaign=GitHubOwnCloud).
 
 ## Installing ONLYOFFICE app for ownCloud 📥
 
@@ -108,7 +108,8 @@ There are several ways to do that:
 
 ## Configuring ONLYOFFICE app for ownCloud 🛠️
 
-In ownCloud open the `~/settings/admin?sectionid=additional#onlyoffice` page with administrative settings for **ONLYOFFICE** section.
+In ownCloud, open **Settings → Admin → ONLYOFFICE**.
+
 Enter the following address to connect ONLYOFFICE Document Server:
 
 ```bash
@@ -290,7 +291,7 @@ The table below will help you to make the right choice.
 | Pricing and licensing | Community Edition | Enterprise Edition |
 | ------------- | ------------- | ------------- |
 | | [Get it now](https://www.onlyoffice.com/download-community?utm_source=github&utm_medium=cpc&utm_campaign=GitHubownCloud#docs-community)  | [Start Free Trial](https://www.onlyoffice.com/download?utm_source=github&utm_medium=cpc&utm_campaign=GitHubownCloud#docs-enterprise)  |
-| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/docs-enterprise-prices?utm_source=github&utm_medium=cpc&utm_campaign=GitHubownCloud)  |
+| Cost  | FREE  | [Go to the pricing page](https://www.onlyoffice.com/pricing?utm_source=github&utm_medium=cpc&utm_campaign=GitHubownCloud)  |
 | Number of users | up to 20 recommended | As in chosen pricing plan |
 | License | GNU AGPL v.3 | Proprietary |
 | **Support** | **Community Edition** | **Enterprise Edition** |
